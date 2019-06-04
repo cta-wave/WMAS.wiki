@@ -70,3 +70,11 @@ No dedicated test files/suites are available for these APIs
 | [Portable Network Graphics (PNG)](https://www.w3.org/2018/12/webmediaapi.html#bib-png)  |
 | **Font specifications**                                                                     |
 | [WOFF File Format](https://www.w3.org/2018/12/webmediaapi.html#bib-woff)                |
+
+
+
+# Number of Test Files
+
+In order to see the total number of test files for a test run, select the APIs from the [landing page](https://webapitests2018.ctawave.org) and press "Continue". The following page will give you the total number of test files. 
+
+Note that each test file might contain multiple subtests. Therefore, we are not able to provide an estimate duration of the test run. However, the progress for each test file can be tracked on the result page of each test session.
