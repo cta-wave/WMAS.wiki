@@ -1,0 +1,3 @@
+# MPEG2 Transport Stream
+
+The MPEG 2 transport stream file (WMAS-MPEGTS-2018-2019-2020.ts) contains three programs with service names WMAS2018 (PMT PID 4096), WMAS2019 (PMT PID 4097) and WMAS2020 (PMT PID 4098). The video content has a length of 1 minute and presents a still image showing the service name itself and silent audio (codecs: AVC, AAC). The multiplex bitrate is low (<0.3 Mbit/s), re-muxing should work fine with most modulators. Each service is assigned an application information table (AIT) with control code AUTOSTART and the respective app url, e.g. https://webapitests2018.ctawave.org/wave/index.html for WMAS2018.
